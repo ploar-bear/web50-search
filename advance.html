@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Advanced Search!</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="top-bar">
+            <span><a href="index.html">Back to Search!</a></span>
+            <span><a href="advance.html">Advance search</a></span>
+        </div>
+        
+        <div class="search">
+            <h1>Advanced Search!</h1>
+
+            <form action="https://google.com/search">               
+                <table class="advance_search">
+                    <tr><td><h2>Find pages with... </h2></td></tr>                    
+                    <tr>
+                        <td><label for="">all these words:</label></td>
+                        <td><input type="text" name="as_q"></td>
+                        <td class="clue">Type the important words: tri-colour rat terrier</td>
+                    </tr>
+                    <tr>
+                        <td><label for="">this exact word or phrase:</label></td>
+                        <td><input type="text" name="as_epq"></td>
+                        <td class="clue">Put exact words in quotes: "rat terrier"</td>
+                    </tr>
+                    <tr>
+                        <td><label for="">any of these words:</label></td>
+                        <td><input type="text" name="as_oq"></td>
+                        <td class="clue">Type OR between all the words you want: miniature OR standard</td>
+                    </tr>
+                    <tr>
+                        <td><label for="">none of these words:</label></td>
+                        <td><input type="text" name="as_eq"></td>
+                        <td class="clue">Put a minus sign just before words that you don't want: -rodent, -"Jack Russell"
+                            <input type="hidden" name="as_qdr" value="all">
+                        </td>
+                    </tr>
+                    <tr>                        
+                        <td><input type="submit" value="Advanced Search"></td>
+                    </tr>
+                </table>                            
+            </form>
+        </div>
+    </body>
+</html>
